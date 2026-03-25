@@ -1,0 +1,19 @@
+{
+  "name": "mmcpserver",
+  "version": "1.0.0",
+  "main": "server.js",
+  "type": "module",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.27.1",
+    "dotenv": "^17.3.1",
+    "googleapis": "^171.4.0",
+    "mysql2": "^3.20.0",
+    "zod": "^4.3.6"
+  }
+}
